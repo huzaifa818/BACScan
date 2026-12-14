@@ -1,5 +1,7 @@
 # BACScan
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25196066.svg)](https://doi.org/10.5281/zenodo.25196066)
+
 **Broken Access Control scanner for authorized penetration testing and bug bounty.**
 Detects BOLA/IDOR and BFLA by dual-identity replay: it records what the owner/admin
 sees, replays the same request as another user and as anonymous, and scores the
@@ -76,6 +78,13 @@ python -m bacscan --update
 - Findings need manual verification; similar-looking error pages can still fool similarity.
 - It tests the endpoints/identities you configure; it does not crawl or brute-force IDs.
 - CSRF-protected cookie flows need fresh tokens in headers; automatic login is not included.
+
+## Citation
+
+If you use BACScan, please cite it:
+
+Khan, Muhammad Huzaifa (2026). *BACScan: Broken Access Control Scanner for
+Authorized Security Testing*. Zenodo. https://doi.org/10.5281/zenodo.25196066
 
 ## License
 
