@@ -1,0 +1,12 @@
+# Local lab config - start lab first: python -m bacscan lab
+target: http://127.0.0.1:8765
+allowed_hosts: [127.0.0.1]
+identities:
+  alice: {role: user, user_id: "1", headers: {Authorization: "Bearer alice-token"}}
+  bob:   {role: user, user_id: "2", headers: {Authorization: "Bearer bob-token"}}
+  admin: {role: admin, headers: {Authorization: "Bearer admin-token"}}
+endpoints:
+  - {method: GET, path: "/api/users/{id}", kind: bola, owner_id: "1"}
+  - {method: GET, path: "/api/fixed/users/{id}", kind: bola, owner_id: "1"}
+  - {method: GET, path: "/api/admin/users", kind: bfla}
+  - {method: GET, path: "/api/fixed/admin/users", kind: bfla}

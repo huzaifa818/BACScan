@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use BACScan, please cite it as below."
+title: "BACScan: Broken Access Control Scanner for Authorized Security Testing"
+authors:
+  - family-names: Khan
+    given-names: Muhammad Huzaifa
+    affiliation: CodexFuse
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/huzaifa818/BACScan"
+abstract: >-
+  Evidence-driven Broken Access Control scanner detecting BOLA/IDOR and BFLA
+  via dual-identity replay, with scope enforcement and safe-mode defaults.
+keywords: [broken-access-control, idor, bola, bfla, penetration-testing, bug-bounty]

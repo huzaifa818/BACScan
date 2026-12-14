@@ -1,0 +1,12 @@
+# Bug bounty / authorized target - secrets ONLY via env vars
+# export ALICE_TOKEN="Bearer ..."  (full header value)
+target: https://example.com
+allowed_hosts: [example.com]
+identities:
+  alice: {role: user, user_id: "1001", headers: {Authorization: "env:ALICE_TOKEN"}}
+  bob:   {role: user, user_id: "1002", headers: {Authorization: "env:BOB_TOKEN"}}
+  admin: {role: admin, headers: {Authorization: "env:ADMIN_TOKEN"}}
+endpoints:
+  - {method: GET, path: "/api/users/{id}", kind: bola, owner_id: "1001"}
+  - {method: GET, path: "/api/orders/{id}", kind: bola, owner_id: "5001"}
+  - {method: GET, path: "/api/admin/users", kind: bfla}
